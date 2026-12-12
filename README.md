@@ -3,6 +3,10 @@
 ## 1. AIM
 To assemble the given universal coupling components and study their construction and working principle.
 
+NAME : KAVISKA B 
+
+REG NO.: 212224250008
+
 ## 2. APPARATUS REQUIRED
 1. Universal coupling components.
 2. Spanner.

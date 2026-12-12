@@ -1,5 +1,4 @@
 # UNIVERSAL-COUPLING
-# UNIVERSAL COUPLING JOINT ASSEMBLY
 
 ## 1. AIM
 To assemble the given universal coupling components and study their construction and working principle.

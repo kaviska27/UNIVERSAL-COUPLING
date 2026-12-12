@@ -45,7 +45,3 @@ A universal coupling is a mechanical device used to transmit rotary motion and t
 Thus, the universal coupling joint assembly was successfully assembled and its construction and working principle were studied.
 
 <img width="959" height="506" alt="image" src="https://github.com/user-attachments/assets/0f49903e-656a-49ba-bbbd-e0e82f99c625" />
-
-4. Central cross (Spider).
-5. Pins.
-6. Keys.
